@@ -1,0 +1,59 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Thời điểm Ronaldo tái xuất",
+      "desc": "Sau thời gian điều trị chấn thương, Cristiano Ronaldo đã trở lại tập luyện và sẵn sàng ra sân thi đấu cùng Al Nassr",
+      "image": "/img/ronaldo Siuu.webp",
+      "date": "March 25, 2026",
+      "author": "Lê Bình An",
+      "content": "Cristiano Ronaldo đã trải qua một thời gian dài điều trị chấn thương, nhưng giờ đây anh đã trở lại tập luyện và sẵn sàng ra sân thi đấu cùng Al Nassr. Thời điểm tái xuất của Ronaldo đã được xác định, và người hâm mộ đang rất háo hức chờ đợi sự trở lại của siêu sao này trên sân cỏ. Với kinh nghiệm và tài năng của mình, Ronaldo chắc chắn sẽ là một phần quan trọng trong đội hình của Al Nassr và mang lại nhiều niềm vui cho người hâm mộ bóng đá trên toàn thế giới."
+    },
+    {
+      "id": "2",
+      "title": "Real Madrid thiết lập nên kỷ lục mới ở đấu trường Champions League",
+      "desc": "Mbappe tỏa sáng với một cú đúp để san bằng thành tích ghi bàn của Cristiano Ronaldo...",
+      "image": "/img/mbapppe.jpg",
+      "date": "October 25, 2026",
+      "author": "Lê Bình An",
+      "content": "Real Madrid dù phải gặp không ít khó khăn và thi đấu thiếu người vẫn có được chiến thắng ngược dòng 2-1 trước Marseille... Kylian Mbappe tiếp tục tỏa sáng với một cú đúp bàn thắng từ chấm phạt đền để giúp đội bóng Hoàng gia Tây Ban Nha có ba điểm trên sân nhà. Kết quả này giúp Real Madrid nối dài mạch toàn thắng trước Marseille"
+    },
+    {
+      "id": "3",
+      "title": "Messi là một chú chó biết đá bóng",
+      "desc": "NNhà báo người Argentina Hernan Casciari đã thể hiện sự nghưỡng mộ Lionel Messi bằng cách ví von siêu sao này như 1 con chó bic...",
+      "image": "/img/messi.webp",
+      "date": "March 20, 2026",
+      "author": "Lê Bình An",
+      "content": "Hernan Casciari, một nhà báo nổi tiếng người Argentina, đã thể hiện sự ngưỡng mộ sâu sắc đối với Lionel Messi bằng cách ví von siêu sao này như một con chó biết đá bóng. Casciari đã chia sẻ rằng Messi có khả năng chơi bóng tuyệt vời và sự tận tụy của anh ấy trên sân cỏ khiến anh trở thành một biểu tượng không chỉ trong làng bóng đá mà còn trong lòng người hâm mộ trên toàn thế giới. Sự so sánh này không chỉ là một lời khen ngợi về kỹ năng chơi bóng của Messi mà còn là một cách để thể hiện tình yêu và sự kính trọng đối với cầu thủ vĩ đại này."
+    },
+    {
+      "id": "4",
+      "title": "Raphinha lỡ tứ kết Cúp C1 vì virus ...",
+      "desc": "Virus FIFA khiến Barca rơi vào tình trạng báo động, khi Raphinha nghỉ 5 tuần vắng mặt trong 3 trận gặp Atletico - với 2 ở tứ kết C1",
+      "image": "/img/mbapppe.jpg",
+      "date": "March 20, 2026",
+      "author": "Lê Bình An",
+      "content": "Raphinha đã bị chẩn đoán mắc virus FIFA, điều này đã khiến anh phải nghỉ thi đấu trong vòng 5 tuần. Điều này đồng nghĩa với việc Raphinha sẽ vắng mặt trong 3 trận đấu quan trọng của Barcelona, bao gồm cả 2 trận tứ kết Champions League gặp Atletico Madrid. Sự vắng mặt của Raphinha sẽ là một tổn thất lớn cho đội bóng xứ Catalan, khi anh là một trong những cầu thủ quan trọng và có khả năng tạo ra sự khác biệt trên sân cỏ."
+    },
+    {
+      "id": "5",
+      "title": "Đội tuyển Việt Nam tăng 5 bậc trên ...",
+      "desc": "FIFA vừa công bố bảng xếp hạng mới nhất của các đội tuyển quốc gia. Đáng chú ý, ĐT Việt Nam đã có sự thăng tiến đáng kể,...",
+      "image": "/img/vietnam.jpg",
+      "date": "March 20, 2026",
+      "author": "Lê Bình An",
+      "content": "FIFA vừa công bố bảng xếp hạng mới nhất của các đội tuyển quốc gia, và đáng chú ý là Đội tuyển Việt Nam đã có sự thăng tiến đáng kể. Theo bảng xếp hạng mới, ĐT Việt Nam đã tăng 5 bậc, đạt vị trí thứ 90 trên thế giới. Đây là một thành tích đáng khích lệ cho bóng đá Việt Nam, cho thấy sự phát triển và nỗ lực không ngừng của đội tuyển trong thời gian qua. Sự thăng tiến này cũng mang lại niềm tự hào lớn cho người hâm mộ bóng đá Việt Nam và hy vọng sẽ tiếp tục duy trì phong độ tốt trong các giải đấu sắp tới."
+    },
+    {
+      "id": "6",
+      "title": "Chơi bóng rổ có lợi gì ? Có nên chơi ...",
+      "desc": "Chơi bóng rổ có lợi ích gì? Tại sao càng ngày càng có nhiều người tham gia môn thể thao này? Bóng rổ có thực sự tốt cho sức khỏe....",
+      "image": "/img/bongro.webp",
+      "date": "March 20, 2026",
+      "author": "Lê Bình An",
+      "content": "Chơi bóng rổ có nhiều lợi ích cho sức khỏe và tinh thần. Môn thể thao này giúp cải thiện sức khỏe tim mạch, tăng cường sức mạnh và sự linh hoạt. Ngoài ra, chơi bóng rổ còn là cách tuyệt vời để giải trí và kết nối với người khác."
+    }
+    
+  ]
+}
